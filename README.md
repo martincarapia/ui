@@ -121,11 +121,11 @@ function ThemeToggle() {
 
   return (
     <Button
-      aria-label="Dark mode"
+      aria-label="Toggle dark mode"
       aria-pressed={resolvedTheme === 'dark'}
       onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
     >
-      Dark mode
+      Toggle dark mode
     </Button>
   );
 }
